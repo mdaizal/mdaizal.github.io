@@ -5,8 +5,8 @@ import { SectionHeading } from '../../../../shared/section-heading/section-headi
 
 /**
  * Projects (PRD §6.6, FR-6.1 … FR-6.7).
- * Seven cards from content only. The first is this site itself — the primary,
- * verifiable AWS evidence; the five internal systems carry no links because they
+ * Eight cards from content only, led by the AWS work (Taprakit, then this site);
+ * the five internal systems carry no links because they
  * are proprietary, and a dead button is worse than none.
  */
 @Component({

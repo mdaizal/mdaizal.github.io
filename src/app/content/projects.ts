@@ -10,6 +10,26 @@ import type { Project } from './models';
  */
 export const PROJECTS: readonly Project[] = [
   {
+    slug: 'taprakit',
+    title: 'Taprakit — serverless link-in-bio app on AWS',
+    period: '2026',
+    summary:
+      'A simpler Linktree for my own links: a public page of social and affiliate links that counts visits and clicks by the social platform they came from.',
+    bullets: [
+      'ASP.NET Core (.NET 10) Minimal API runs on AWS Lambda (arm64) behind an API Gateway HTTP API, throttled to cap runaway cost.',
+      'Data lives in one on-demand DynamoDB table (single-table design) with point-in-time recovery and deletion protection; counters are kept per day and store no IP addresses.',
+      'The React + TypeScript site is served from a private S3 bucket through CloudFront with Origin Access Control; a CloudFront Function handles app routes, and path-based routing puts the site and API on one origin, so no CORS.',
+      'Defined in two CloudFormation stacks, with a least-privilege IAM role for the Lambda, the Google sign-in secret in SSM Parameter Store and logs in CloudWatch.',
+      'Custom domain on an ACM certificate validated through Cloudflare DNS; the owner signs in with Google OAuth.',
+      'API covered by xUnit integration tests against DynamoDB Local in Docker; front end tested with Vitest and React Testing Library.',
+    ],
+    tags: ['AWS', 'Lambda', 'API Gateway', 'DynamoDB', 'CloudFront', 'CloudFormation', '.NET 10'],
+    domain: 'aws',
+    featured: true,
+    repoUrl: 'https://github.com/mdaizal/taprakit',
+    liveUrl: 'https://taprakit.link',
+  },
+  {
     slug: 'portfolio-site-aws',
     title: 'Portfolio site on AWS (this site)',
     period: '2026',
