@@ -10,6 +10,25 @@ import type { Project } from './models';
  */
 export const PROJECTS: readonly Project[] = [
   {
+    slug: 'stm32-rng-console',
+    title: 'STM32 Nucleo — random number generator and serial console app',
+    period: '2026',
+    summary:
+      'Learning embedded development on an STM32 Nucleo-H753ZI: a xorshift random number generator running on the board, and a desktop app I built to read its output.',
+    bullets: [
+      'Flashed firmware with a 32-bit xorshift pseudo-random number generator to the board and read its output in my own console app.',
+      'The generator runs from a typed command that sets the seed, how many numbers to return and whether to print them in hex.',
+      'Checked the board against a separate xorshift32 implementation: with the same seed, all ten numbers matched.',
+      'The desktop app is built with Tauri 2: Rust handles the serial port and logging, TypeScript the window. It talks to the board over UART through the ST-Link USB port.',
+      'It shows text and binary data, reconnects after an unplug and logs the exact bytes received; a GitHub Actions workflow tests it on Windows and builds the installers.',
+      'Built with AI-assisted development tools.',
+    ],
+    tags: ['STM32', 'Embedded', 'UART', 'Rust', 'Tauri', 'TypeScript'],
+    domain: 'embedded',
+    featured: true,
+    repoUrl: 'https://github.com/mdaizal/stm32_app',
+  },
+  {
     slug: 'taprakit',
     title: 'Taprakit — serverless link-in-bio app on AWS',
     period: '2026',

@@ -231,7 +231,7 @@ export interface SkillGroup {
 
 export interface Project {
   slug: string; title: string; period: string; summary: string; bullets: string[];
-  tags: string[]; domain: 'dotnet' | 'aws' | 'go'; featured?: boolean;
+  tags: string[]; domain: 'dotnet' | 'aws' | 'go' | 'embedded'; featured?: boolean;
   repoUrl?: string; liveUrl?: string; writeUpUrl?: string;
 }
 

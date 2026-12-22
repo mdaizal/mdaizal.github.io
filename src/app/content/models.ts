@@ -6,7 +6,7 @@
  */
 
 export type Level = 'learning' | 'working' | 'proficient' | 'strong';
-export type ProjectDomain = 'dotnet' | 'aws' | 'go';
+export type ProjectDomain = 'dotnet' | 'aws' | 'go' | 'embedded';
 export type CertStatus = 'earned' | 'in-progress' | 'planned';
 export type SkillCategory =
   | 'Languages'

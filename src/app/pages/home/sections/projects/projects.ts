@@ -5,7 +5,7 @@ import { SectionHeading } from '../../../../shared/section-heading/section-headi
 
 /**
  * Projects (PRD §6.6, FR-6.1 … FR-6.7).
- * Eight cards from content only, led by the AWS work (Taprakit, then this site);
+ * Nine cards from content only, led by the STM32 work, then AWS (Taprakit, this site);
  * the five internal systems carry no links because they
  * are proprietary, and a dead button is worse than none.
  */
@@ -20,7 +20,7 @@ import { SectionHeading } from '../../../../shared/section-heading/section-headi
           title="Projects"
           headingId="projects-heading"
           eyebrow="Selected work"
-          lead="Production systems I built and supported at Panasonic, the AWS work I am doing now, and this site itself."
+          lead="Production systems I built and supported at Panasonic, the AWS work I am doing now, my first steps in embedded development, and this site itself."
         />
 
         <div class="grid gap-6 lg:grid-cols-2">
