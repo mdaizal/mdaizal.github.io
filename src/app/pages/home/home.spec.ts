@@ -7,7 +7,7 @@ import { Home } from './home';
  *
  * These assertions are the ones a reviewer would otherwise have to check by eye
  * against the live URL, so they run in CI: one h1, every nav anchor present, all
- * six roles and all eight projects rendered, and no phone number anywhere.
+ * six roles and all nine projects rendered, and no phone number anywhere.
  */
 describe('Home — single-page acceptance', () => {
   async function render(): Promise<HTMLElement> {
@@ -47,9 +47,16 @@ describe('Home — single-page acceptance', () => {
     expect(text).toContain('Trilevel');
   });
 
-  it('renders all eight project cards', async () => {
+  it('renders all nine project cards', async () => {
     const el = await render();
-    expect(el.querySelectorAll('app-project-card').length).toBe(8);
+    expect(el.querySelectorAll('app-project-card').length).toBe(9);
+  });
+
+  it('leads the projects with the STM32 work, then Taprakit', async () => {
+    const el = await render();
+    const titles = Array.from(el.querySelectorAll('app-project-card h3')).map((h) => h.textContent);
+    expect(titles[0]).toContain('STM32');
+    expect(titles[1]).toContain('Taprakit');
   });
 
   it('renders all six skill groups', async () => {
